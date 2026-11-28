@@ -1,9 +1,17 @@
 ### 代表性论著 / Selected Publications
 
-&#42; 通讯作者 / Corresponding author
+[教材](#textbooks) · [期刊与会议论文](#papers) · [获奖与荣誉](#awards)
 
+#### 参编教材 / Textbooks
+{: #textbooks}
+
+- 《数据结构》，参编。
+- 《人工智能技术应用》，参编。
 
 #### SCI / 国际期刊论文
+{: #papers}
+
+&#42; 通讯作者 / Corresponding author
 
 1. **Qingchun Bai**, Jie Zhou, Qin Chen, Yuxuan Lai, Junru Zhu, Tianzhen Yu, Yanyun Zhong, and Qiang Shi&#42;. [What makes an LLM a tutor? A component-centric survey of LLM-based and agentic tutoring systems](https://doi.org/10.1007/s44336-026-00047-y). *Vicinagearth*, 3(1), article 16 (2026).
 2. Yunxing Lu, Xiaohan Wang, **Qingchun Bai**, Qiang Shi, Yiman Song, Lin Zhou, Zhenhua Wu&#42;, and Hongju Mao&#42;. [Deep-Learning-Assisted Integrated Microfluidic Platform for Automated Analysis of EV RNA Mutations](https://doi.org/10.3390/mi17101193). *Micromachines*, 17(10), article 1193 (2026).
@@ -87,3 +95,30 @@
 #### 其他会议论文
 
 1. Fubao Zhu, Xiaoqi Huo, Xianjing Xu, and **Qingchun Bai**. The design and implementation of emergency Web GIS system based on Flex applications. In *Proceedings of 2013 International Conference on Sport Science and Computer Science*, Hong Kong Education Society, 2013: 8.
+
+---
+
+### 获奖与荣誉 / Selected Awards and Honors
+{: #awards}
+
+#### 教学与科研成果 / Teaching and Research Awards
+
+- **2026 · 上海开放大学校级教学成果奖一等奖**。《HyFlex-AI 协同驱动：人工智能与数字教育创新助力教师发展培训体系创新与实践》，第四完成人。
+- **2026 · 全国高校人工智能课程教学改革研讨会暨高级研修班优秀案例一等奖**。《基于对话式 AI 助手的音乐鉴赏创新力教学实践——以〈送别〉为例》，第二署名。
+- **2026 · 全国高校人工智能课程教学改革研讨会暨高级研修班优秀案例二等奖**。《基于 AI 情感分析与交互式创作的音乐鉴赏创新力引导与评价系统》，第二署名。
+- **2026 · “AI 驱动教育研究论文写作”征文活动人机共创先锋论文提名**。《算法栖居与人机共生：未来学校的生态重构、逻辑级联与价值回归——基于全球 30 个典型案例的 AI 驱动混合研究》，第三作者。
+- **2025 · 全国高校人工智能赋能教育大会优秀案例二等奖、最佳案例海报**。《〈哈巴涅拉〉数字化音乐欣赏教学：基于情境创设工具包的教学实践》，案例及海报第一署名。
+- **2025 · 中国教育技术协会 AI 赋能在线教学创新成果大赛优秀奖**。《基于 AI 的探究式音乐交互学习资源》，成果负责人。
+- **2025 · 中国教育技术协会音体美数智专业委员会案例课例大赛二等奖**。《基于情境创设的音乐一站式授课工具包》，成果完成人。
+- **2024 · 上海开放大学优秀科研成果二等奖**。获奖论文为 *A weakly supervised knowledge attentive network for aspect-level sentiment classification*。
+- **2024 · 中国教育技术协会首届教育数字人大赛智能助学赛道一等奖**。上海开放大学团队获奖。
+
+#### 个人荣誉 / Individual Honors
+
+- **2024**　上海开放大学五四青年奖。
+- **2024**　上海开放大学 2022—2023 年度科研先进工作者。
+
+#### 指导学生获奖 / Student Awards under Supervision
+
+- **2026**　第十八届上海市大学生计算机应用能力大赛优胜奖。
+- **2023**　世界 5G 大会 5G 应用设计揭榜赛高校组优秀奖。
