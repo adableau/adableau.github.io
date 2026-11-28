@@ -26,8 +26,8 @@
 9. **Qingchun Bai**&#42;, Jun Xiao, and Jie Zhou. [A weakly supervised knowledge attentive network for aspect-level sentiment classification](https://doi.org/10.1007/s11227-022-04820-w). *The Journal of Supercomputing*, 79(5), 5403–5420 (2023). (SCI期刊，CCF-C)
 10. **Qingchun Bai**, Jie Zhou&#42;, and Liang He. [PG-RNN: Using position-gated recurrent neural networks for aspect-based sentiment classification](https://doi.org/10.1007/s11227-021-04019-5). *The Journal of Supercomputing*, 78(3), 4073–4094 (2022). (SCI期刊)
 11. **Qingchun Bai**, Yuanbin Wu, Jie Zhou, and Liang He. Aligned variational autoencoder for matching danmaku and video storylines. *Neurocomputing*, 454: 228-237 (2021). (SCI期刊)
-12. **Qingchun Bai**, Kai Wei, Jie Zhou, Chao Xiong, Yuanbin Wu, Xin Lin, and Liang He. Entity-level sentiment prediction in Danmaku video interaction. *Journal of Supercomputing*, 77(9): 9474-9493 (2021). (SCI期刊)
-13. **Qingchun Bai**, Qinmin Vivian Hu, Linhui Ge, and Liang He. Stories That Big Danmaku Data Can Tell as a New Media. *IEEE Access*, 2019: 53509-53519. (SCI期刊)
+12. **Qingchun Bai**, Kai Wei, Jie Zhou, Chao Xiong, Yuanbin Wu, Xin Lin, and Liang He. [Entity-level sentiment prediction in Danmaku video interaction](https://doi.org/10.1007/s11227-021-03652-4). *Journal of Supercomputing*, 77(9): 9474-9493 (2021). (SCI期刊) [PDF 全文]({{ '/files/danmaku-entity-level-sentiment-2021.pdf' | relative_url }})
+13. **Qingchun Bai**, Qinmin Vivian Hu, Linhui Ge, and Liang He. [Stories That Big Danmaku Data Can Tell as a New Media](https://doi.org/10.1109/ACCESS.2019.2909054). *IEEE Access*, 7, 53509–53519 (2019). (SCI期刊) [PDF 全文](https://ieeexplore.ieee.org/ielx7/6287639/8600701/08681067.pdf)
 
 
 ### 中文期刊论文
@@ -67,7 +67,7 @@
 11. Qi Zhang, Jie Zhou, Qin Chen, **Qingchun Bai**, Jun Xiao, and Liang He. ECNU_ICA at SemEval-2022 Task 10: A Simple and Unified Model for Monolingual and Crosslingual Structured Sentiment Analysis. *SemEval 2022: The 16th International Workshop on Semantic Evaluation*.
 12. Qi Zhang, Jie Zhou, Qin Chen, **Qingchun Bai**, Jun Xiao, and Liang He. A Knowledge-Enhanced Adversarial Model for Cross-lingual Structured Sentiment Analysis. *IJCNN 2022: International Joint Conference on Neural Networks*. (CCF-C)
 13. **Qingchun Bai**, Kai Wei, Mengwei Chen, Qinmin Hu, and Liang He. Mining Temporal Discriminant Frames via Joint Matrix Factorization: A Case Study of Illegal Immigration in the U.S. News Media. *KSEM 2018: International Conference on Knowledge Science, Engineering and Management*, 260-267. (CCF-C)
-14. **Qingchun Bai**, Jiayi Chen, Qinmin Hu, and Liang He. ECNU at CLEF PIR 2018: Evaluation of Personalized Information Retrieval. *Conference and Labs of the Evaluation Forum*, 2018.
+14. **Qingchun Bai**, Jiayi Chen, Qinmin Hu, and Liang He. ECNU at CLEF PIR 2018: Evaluation of Personalized Information Retrieval. *Conference and Labs of the Evaluation Forum*, 2018. [PDF 全文]({{ '/files/ecnu-clef-pir-2018.pdf' | relative_url }})
 15. **Qingchun Bai**, Qinmin Hu, Faming Fang, and Liang He. Topic Detection with Danmaku: A Time-Sync Joint NMF Approach. *DEXA 2018: Database and Expert Systems Applications*, 428-435. (CCF-C)
 
 
