@@ -36,7 +36,7 @@
 3. 于天贞, **白庆春**&#42;. [生成式AI语境下教师数智教学领导力的重塑机制研究](https://d.wanfangdata.com.cn/periodical/jxjyky202603009)[J]. *教育学术月刊*, 2026(3): 85–93. (CSSCI扩展)
 4. 张龙飞, 宋扬, **白庆春**. [面向动态知识库的多教师知识问答模型](https://doi.org/10.3969/j.issn.1000-386x.2026.02.027)[J]. *计算机应用与软件*, 2026, 43(2): 204–213.
 5. 付睿云, 吴垠舟, **白庆春**, 陈蕴, 吕泰彧. [CAE技术促进深度学习的理论构建与实证研究](https://doi.org/10.3969/j.issn.1672-545X.2026.01.030)[J]. *装备制造技术*, 2026(1): 116–118.
-6. 褚劲风, **白庆春**&#42;. [基于微博数据的上海红色资源网络关注度文本挖掘研究](https://doi.org/10.3969/j.issn.1004-9479.2025.10.20240441)[J]. *世界地理研究*, 2025, 34(10): 168–181.
+6. <span id="paper-shanghai-red-resources-weibo"></span>褚劲风, **白庆春**&#42;. [基于微博数据的上海红色资源网络关注度文本挖掘研究](https://doi.org/10.3969/j.issn.1004-9479.2025.10.20240441)[J]. *世界地理研究*, 2025, 34(10): 168–181.
 7. <span id="paper-prompt-qa-event-detection"></span>汤萌萌, 郭渊博, 张晗, **白庆春**, 陈庆礼, 张博闻. [基于提示问答数据增强的小样本网络安全事件检测方法](https://doi.org/10.11959/j.issn.1000-436x.2024105)[J]. *通信学报*, 2024, 45(8): 62–74. [PDF 全文]({{ '/files/prompt-qa-event-detection-2024.pdf' | relative_url }})
 8. <span id="paper-adult-computational-thinking"></span>付睿云, **白庆春**. [成人数字化转型需要关注的要点：计算思维——基于486名成人学习者的调查](https://zone.cbpt.cnki.net/portal/journal/portal/client/paper/a351d5569ee6fd4360626e6965d016e4)[J]. *中国职业技术教育*, 2024(9): 38–49. (人大复印资料全文转载)
 9. <span id="paper-coi-adult-teaching"></span>付睿云, **白庆春**. [COI视域下成人教学低效性分析及其应对措施](https://doi.org/10.3969/j.issn.1006-7353.2024.05.002)[J]. *高等继续教育学报*, 2024, 37(5): 9–14, 27. [PDF 全文]({{ '/files/coi-adult-teaching-2024.pdf' | relative_url }})
