@@ -16,7 +16,7 @@
 ### SCI / 国际期刊论文
 
 1. <span id="paper-active-example-retrieval"></span>Yuxuan Lai, Yidan Wang, and **Qingchun Bai**&#42;. [Active Example Retrieval based In-context Learning for Chinese Essay Rhetoric Recognition](https://doi.org/10.3724/2096-7004.di.2026.0370). *Data Intelligence*, online October 21, 2026. （中科院计算机科学 2 区，2025 版，WoS ESCI）
-2. <span id="paper-llm-tutor-survey"></span>**Qingchun Bai**, Jie Zhou, Qin Chen, Yuxuan Lai, Junru Zhu, Tianzhen Yu, Yanyun Zhong, and Qiang Shi&#42;. [What makes an LLM a tutor? A component-centric survey of LLM-based and agentic tutoring systems](https://doi.org/10.1007/s44336-026-00047-y). *Vicinagearth*, 3(1), article 16 (2026).
+2. <span id="paper-llm-tutor-survey"></span>**Qingchun Bai**, Jie Zhou, Qin Chen, Yuxuan Lai, Junru Zhu, Tianzhen Yu, Yanyun Zhong, and Qiang Shi&#42;. [What makes an LLM a tutor? A component-centric survey of LLM-based and agentic tutoring systems](https://doi.org/10.1007/s44336-026-00047-y). *Vicinagearth*, 3(1), article 16 (2026). [PDF 全文]({{ '/files/llm-tutor-survey-2026.pdf' | relative_url }})
 3. Yunxing Lu, Xiaohan Wang, **Qingchun Bai**, Qiang Shi, Yiman Song, Lin Zhou, Zhenhua Wu&#42;, and Hongju Mao&#42;. [Deep-Learning-Assisted Integrated Microfluidic Platform for Automated Analysis of EV RNA Mutations](https://doi.org/10.3390/mi17101193). *Micromachines*, 17(10), article 1193 (2026).
 4. <span id="paper-llm-personality"></span>Yuhao Dan, Lang Yu, Jiaju Lin, Qin Chen, Jie Zhou, Junfeng Tian, **Qingchun Bai**, and Liang He. [A mechanistic interpretability perspective on personality in large language models](https://doi.org/10.1016/j.ipm.2026.104962). *Information Processing & Management*, 63(8), article 104962 (2026). （SCI一区）
 5. <span id="paper-adaptive-momentum-moe"></span>Tianyu Huai, Jie Zhou, Qin Chen, **Qingchun Bai**, Ze Zhou, Xipeng Qiu, and Liang He. [Adaptive Momentum Mixture-of-Experts for Continual Visual Question Answering](https://doi.org/10.1109/TCSVT.2025.3637303). *IEEE Transactions on Circuits and Systems for Video Technology*, 36(4), 4885–4899 (2026, online 2025). (SCI期刊，CCF-B)
@@ -44,7 +44,7 @@
 10. <span id="paper-generative-ai-online-learning"></span>肖君, **白庆春**, 陈沫, 陆璐. [生成式人工智能赋能在线学习场景与实施路径](https://doi.org/10.13811/j.cnki.eer.2023.09.008)[J]. *电化教育研究*, 2023, 44(9): 57–63, 99. (CSSCI) [PDF 全文]({{ '/files/generative-ai-online-learning-2023.pdf' | relative_url }})
 11. <span id="paper-ai-governance-for-minors"></span>倪琴, 贺樑&#42;, 王英英, **白庆春**, 吴永和. [人工智能向善：面向未成年人的人工智能应用监管探研——面向未成年人的人工智能技术规范研究（三）](https://doi.org/10.13811/j.cnki.eer.2023.08.005)[J]. *电化教育研究*, 2023, 44(8): 33–41. (CSSCI) [PDF 全文]({{ '/files/ai-governance-for-minors-2023.pdf' | relative_url }})
 12. <span id="paper-ai-education-data-bias"></span>付睿云, **白庆春**, 吕泰彧. [人工智能教育数据偏见成因机制及家校共治探讨](https://doi.org/10.3969/j.issn.1674-2117.2023.24.027)[J]. *中国信息技术教育*, 2023(24): 75–78. [PDF 全文]({{ '/files/ai-education-data-bias-2023.pdf' | relative_url }})
-13. 魏廷江, 倪琴, 高荣, 郝煜佳, **白庆春**. 面向教育大数据的知识追踪研究综述[J]. *上海师范大学学报（自然科学版）*, 2022, 51(02): 171-179.
+13. 魏廷江, 倪琴, 高荣, 郝煜佳, **白庆春**. 面向教育大数据的知识追踪研究综述[J]. *上海师范大学学报（自然科学版）*, 2022, 51(02): 171-179. [PDF 全文]({{ '/files/education-big-data-knowledge-tracing-2022.pdf' | relative_url }})
 14. 朱付保, **白庆春**, 汤萌萌, 朱颢东. 基于MapReduce的数据流频繁项集挖掘算法[J]. *华中师范大学学报（自然科学版）*, 2017, 51(04): 429-434.
 15. 朱付保, 徐显景, **白庆春**, 朱颢东. 基于空间自相关性和模糊集的空间数据噪声点检测算法[J]. *计算机应用与软件*, 2016, 33(03): 264-266.
 16. 朱付保, 徐显景, **白庆春**, 朱颢东. 基于数据集对象平均离群因子的离群点选择算法[J]. *微电子学与计算机*, 2016, 33(01): 131-134, 139.
