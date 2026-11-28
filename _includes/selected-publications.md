@@ -3,6 +3,7 @@
 <nav class="publication-nav" aria-label="成果分类">
   <a href="#textbooks">教材</a>
   <a href="#papers">期刊与会议论文</a>
+  <a href="#standards">国家标准</a>
   <a href="#awards">获奖与荣誉</a>
 </nav>
 
@@ -101,6 +102,21 @@
 1. Fubao Zhu, Xiaoqi Huo, Xianjing Xu, and **Qingchun Bai**. The design and implementation of emergency Web GIS system based on Flex applications. In *Proceedings of 2013 International Conference on Sport Science and Computer Science*, Hong Kong Education Society, 2013: 8.
 
 ---
+
+### 国家标准研制 / National Standards
+{: #standards}
+
+白庆春参与了国家标准化指导性技术文件《人工智能教育应用系统》全部五个部分的起草。**第 5 部分《非学历教育》**由上海开放大学牵头起草，白庆春在主要起草人中列第 2 位，负责非学历教育应用场景分析、技术要求起草与草案修订。
+
+截至 2026 年 11 月 28 日，全国标准信息公共服务平台显示，五个登记项目均处于“正在批准”阶段。
+
+| 《人工智能教育应用系统》 | 项目登记号（官方记录） |
+| --- | --- |
+| 第 1 部分　基本要求 | [20256696-Z-469](https://std.samr.gov.cn/gb/search/gbDetailed?id=447CCCE1523E4ECDE06397BE0A0AB363) |
+| 第 2 部分　基础教育 | [20256695-Z-469](https://std.samr.gov.cn/gb/search/gbDetailed?id=447CCCE1523D4ECDE06397BE0A0AB363) |
+| 第 3 部分　高等教育 | [20256697-Z-469](https://std.samr.gov.cn/gb/search/gbDetailed?id=447CCCE1523F4ECDE06397BE0A0AB363) |
+| 第 4 部分　职业教育 | [20256698-Z-469](https://std.samr.gov.cn/gb/search/gbDetailed?id=447CCCE152404ECDE06397BE0A0AB363) |
+| 第 5 部分　非学历教育 | [20256699-Z-469](https://std.samr.gov.cn/gb/search/gbDetailed?id=447CCCE152414ECDE06397BE0A0AB363) |
 
 ### 获奖与荣誉 / Selected Awards and Honors
 {: #awards}
