@@ -32,16 +32,16 @@
 ### 中文期刊论文
 
 1. <span id="paper-learning-genesis"></span>贾炜, **白庆春**&#42;, 于天贞, 张乐乐. [学习创生：人工智能赋能创新思维发展](https://openedu.sou.edu.cn/frontsite/series_details.aspx?id=2840)[J]. *开放教育研究*, 2026, 32(6): 54–61. [PDF 全文]({{ '/files/learning-genesis-ai-creative-thinking-2026.pdf' | relative_url }})
-2. <span id="paper-ai-curriculum-reconstruction"></span>李学书, **白庆春**. [人工智能时代课程重构的可能图景与行动逻辑](https://d.wanfangdata.com.cn/periodical/kcjcjf202604004)[J]. *课程·教材·教法*, 2026, 46(4): 21–29. (CSSCI)
+2. <span id="paper-ai-curriculum-reconstruction"></span>李学书, **白庆春**. [人工智能时代课程重构的可能图景与行动逻辑](https://d.wanfangdata.com.cn/periodical/kcjcjf202604004)[J]. *课程·教材·教法*, 2026, 46(4): 21–29. (CSSCI) [PDF 全文]({{ '/files/ai-curriculum-reconstruction-2026.pdf' | relative_url }})
 3. 于天贞, **白庆春**&#42;. [生成式AI语境下教师数智教学领导力的重塑机制研究](https://d.wanfangdata.com.cn/periodical/jxjyky202603009)[J]. *教育学术月刊*, 2026(3): 85–93. (CSSCI扩展)
 4. 张龙飞, 宋扬, **白庆春**. [面向动态知识库的多教师知识问答模型](https://doi.org/10.3969/j.issn.1000-386x.2026.02.027)[J]. *计算机应用与软件*, 2026, 43(2): 204–213.
 5. 付睿云, 吴垠舟, **白庆春**, 陈蕴, 吕泰彧. [CAE技术促进深度学习的理论构建与实证研究](https://doi.org/10.3969/j.issn.1672-545X.2026.01.030)[J]. *装备制造技术*, 2026(1): 116–118.
-6. <span id="paper-shanghai-red-resources-weibo"></span>褚劲风, **白庆春**&#42;. [基于微博数据的上海红色资源网络关注度文本挖掘研究](https://doi.org/10.3969/j.issn.1004-9479.2025.10.20240441)[J]. *世界地理研究*, 2025, 34(10): 168–181.
+6. <span id="paper-shanghai-red-resources-weibo"></span>褚劲风, **白庆春**&#42;. [基于微博数据的上海红色资源网络关注度文本挖掘研究](https://doi.org/10.3969/j.issn.1004-9479.2025.10.20240441)[J]. *世界地理研究*, 2025, 34(10): 168–181. [PDF 全文]({{ '/files/shanghai-red-resources-weibo-2025.pdf' | relative_url }})
 7. <span id="paper-prompt-qa-event-detection"></span>汤萌萌, 郭渊博, 张晗, **白庆春**, 陈庆礼, 张博闻. [基于提示问答数据增强的小样本网络安全事件检测方法](https://doi.org/10.11959/j.issn.1000-436x.2024105)[J]. *通信学报*, 2024, 45(8): 62–74. [PDF 全文]({{ '/files/prompt-qa-event-detection-2024.pdf' | relative_url }})
 8. <span id="paper-adult-computational-thinking"></span>付睿云, **白庆春**. [成人数字化转型需要关注的要点：计算思维——基于486名成人学习者的调查](https://zone.cbpt.cnki.net/portal/journal/portal/client/paper/a351d5569ee6fd4360626e6965d016e4)[J]. *中国职业技术教育*, 2024(9): 38–49. (人大复印资料全文转载)
 9. <span id="paper-coi-adult-teaching"></span>付睿云, **白庆春**. [COI视域下成人教学低效性分析及其应对措施](https://doi.org/10.3969/j.issn.1006-7353.2024.05.002)[J]. *高等继续教育学报*, 2024, 37(5): 9–14, 27. [PDF 全文]({{ '/files/coi-adult-teaching-2024.pdf' | relative_url }})
 10. <span id="paper-generative-ai-online-learning"></span>肖君, **白庆春**, 陈沫, 陆璐. [生成式人工智能赋能在线学习场景与实施路径](https://doi.org/10.13811/j.cnki.eer.2023.09.008)[J]. *电化教育研究*, 2023, 44(9): 57–63, 99. (CSSCI) [PDF 全文]({{ '/files/generative-ai-online-learning-2023.pdf' | relative_url }})
-11. <span id="paper-ai-governance-for-minors"></span>倪琴, 贺樑&#42;, 王英英, **白庆春**, 吴永和. [人工智能向善：面向未成年人的人工智能应用监管探研——面向未成年人的人工智能技术规范研究（三）](https://doi.org/10.13811/j.cnki.eer.2023.08.005)[J]. *电化教育研究*, 2023, 44(8): 33–41. (CSSCI)
+11. <span id="paper-ai-governance-for-minors"></span>倪琴, 贺樑&#42;, 王英英, **白庆春**, 吴永和. [人工智能向善：面向未成年人的人工智能应用监管探研——面向未成年人的人工智能技术规范研究（三）](https://doi.org/10.13811/j.cnki.eer.2023.08.005)[J]. *电化教育研究*, 2023, 44(8): 33–41. (CSSCI) [PDF 全文]({{ '/files/ai-governance-for-minors-2023.pdf' | relative_url }})
 12. <span id="paper-ai-education-data-bias"></span>付睿云, **白庆春**, 吕泰彧. [人工智能教育数据偏见成因机制及家校共治探讨](https://doi.org/10.3969/j.issn.1674-2117.2023.24.027)[J]. *中国信息技术教育*, 2023(24): 75–78. [PDF 全文]({{ '/files/ai-education-data-bias-2023.pdf' | relative_url }})
 13. 魏廷江, 倪琴, 高荣, 郝煜佳, **白庆春**. 面向教育大数据的知识追踪研究综述[J]. *上海师范大学学报（自然科学版）*, 2022, 51(02): 171-179.
 14. 朱付保, **白庆春**, 汤萌萌, 朱颢东. 基于MapReduce的数据流频繁项集挖掘算法[J]. *华中师范大学学报（自然科学版）*, 2017, 51(04): 429-434.
