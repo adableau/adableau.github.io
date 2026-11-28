@@ -24,13 +24,16 @@ redirect_from:
 <section id="papers" class="home-papers" aria-labelledby="featured-publications">
   <div class="home-section-head">
     <h2 id="featured-publications">代表性论文 <span lang="en">Selected Publications</span></h2>
-    <a class="home-more" href="{{ '/publications/' | relative_url }}#papers">完整论文目录</a>
+    <div class="home-publication-links">
+      <a class="home-more" href="{{ '/publications/' | relative_url }}#paper-topics">按主题查论文</a>
+      <a class="home-more" href="{{ '/publications/' | relative_url }}#papers">完整论文目录</a>
+    </div>
   </div>
   <ul class="featured-papers" role="list">
     <li>
       <div class="paper-source"><span>2026</span> 开放教育研究</div>
       <div><a class="paper-title" href="{{ '/files/learning-genesis-ai-creative-thinking-2026.pdf' | relative_url }}">学习创生：人工智能赋能创新思维发展</a>
-        <p class="paper-authors">贾炜、<strong>白庆春</strong>（通讯作者）、于天贞、张乐乐 · <a href="{{ '/files/learning-genesis-ai-creative-thinking-2026.pdf' | relative_url }}">PDF 全文</a> · <a href="https://doi.org/10.13966/j.cnki.kfjyyj.2026.06.004">DOI</a></p></div>
+        <p class="paper-authors">贾炜、<strong>白庆春</strong>（通讯作者）、于天贞、张乐乐 · <a href="{{ '/files/learning-genesis-ai-creative-thinking-2026.pdf' | relative_url }}">PDF 全文</a> · <a href="https://openedu.sou.edu.cn/frontsite/series_details.aspx?id=2840">期刊页面</a></p></div>
     </li>
     <li>
       <div class="paper-source"><span>2026</span> EMNLP Findings</div>

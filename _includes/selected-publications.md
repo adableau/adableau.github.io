@@ -1,9 +1,12 @@
 <nav class="publication-nav" aria-label="成果分类">
+  <a href="#paper-topics">论文主题索引</a>
   <a href="#papers">学术论文与著作章节</a>
   <a href="#textbooks">参编教材</a>
   <a href="#standards">国家标准</a>
   <a href="#awards">获奖与荣誉</a>
 </nav>
+
+{% include publication-topics.html %}
 
 ## 学术论文与著作章节 / Papers and Book Chapters
 {: #papers}
@@ -12,13 +15,13 @@
 
 ### SCI / 国际期刊论文
 
-1. **Qingchun Bai**, Jie Zhou, Qin Chen, Yuxuan Lai, Junru Zhu, Tianzhen Yu, Yanyun Zhong, and Qiang Shi&#42;. [What makes an LLM a tutor? A component-centric survey of LLM-based and agentic tutoring systems](https://doi.org/10.1007/s44336-026-00047-y). *Vicinagearth*, 3(1), article 16 (2026).
+1. <span id="paper-llm-tutor-survey"></span>**Qingchun Bai**, Jie Zhou, Qin Chen, Yuxuan Lai, Junru Zhu, Tianzhen Yu, Yanyun Zhong, and Qiang Shi&#42;. [What makes an LLM a tutor? A component-centric survey of LLM-based and agentic tutoring systems](https://doi.org/10.1007/s44336-026-00047-y). *Vicinagearth*, 3(1), article 16 (2026).
 2. Yunxing Lu, Xiaohan Wang, **Qingchun Bai**, Qiang Shi, Yiman Song, Lin Zhou, Zhenhua Wu&#42;, and Hongju Mao&#42;. [Deep-Learning-Assisted Integrated Microfluidic Platform for Automated Analysis of EV RNA Mutations](https://doi.org/10.3390/mi17101193). *Micromachines*, 17(10), article 1193 (2026).
-3. Yuhao Dan, Lang Yu, Jiaju Lin, Qin Chen, Jie Zhou, Junfeng Tian, **Qingchun Bai**, and Liang He. [A mechanistic interpretability perspective on personality in large language models](https://doi.org/10.1016/j.ipm.2026.104962). *Information Processing & Management*, 63(8), article 104962 (2026). (SCI期刊，CCF-B)
-4. Tianyu Huai, Jie Zhou, Qin Chen, **Qingchun Bai**, Ze Zhou, Xipeng Qiu, and Liang He. [Adaptive Momentum Mixture-of-Experts for Continual Visual Question Answering](https://doi.org/10.1109/TCSVT.2025.3637303). *IEEE Transactions on Circuits and Systems for Video Technology*, 36(4), 4885–4899 (2026, online 2025). (SCI期刊，CCF-B)
-5. **Qingchun Bai**&#42;, Mengmeng Tang, Yang Song, and Jun Xiao. [Extracting entity and relationship interactions from danmaku-video comments using a neural bootstrapping framework](https://doi.org/10.1007/s11227-023-05817-9). *The Journal of Supercomputing*, 80(7), 9894–9916 (2024). (SCI期刊，CCF-C) [PDF 全文]({{ '/files/danmaku-neural-bootstrapping-2024.pdf' | relative_url }})
-6. Xianghui Meng, Yang Song, **Qingchun Bai**, and Taoyi Wang. [CBKI: A confidence-based knowledge integration framework for multi-choice machine reading comprehension](https://doi.org/10.1016/j.knosys.2023.110796). *Knowledge-Based Systems*, 277, article 110796 (2023). (SCI期刊，CCF-C)
-7. Mengmeng Tang, Yuanbo Guo, **Qingchun Bai**, and Han Zhang&#42;. [Trigger-free cybersecurity event detection based on contrastive learning](https://doi.org/10.1007/s11227-023-05454-2). *The Journal of Supercomputing*, 79(18), 20984–21007 (2023). (SCI期刊，CCF-C) [PDF 全文]({{ '/files/trigger-free-cybersecurity-event-detection-2023.pdf' | relative_url }})
+3. <span id="paper-llm-personality"></span>Yuhao Dan, Lang Yu, Jiaju Lin, Qin Chen, Jie Zhou, Junfeng Tian, **Qingchun Bai**, and Liang He. [A mechanistic interpretability perspective on personality in large language models](https://doi.org/10.1016/j.ipm.2026.104962). *Information Processing & Management*, 63(8), article 104962 (2026). (SCI期刊，CCF-B)
+4. <span id="paper-adaptive-momentum-moe"></span>Tianyu Huai, Jie Zhou, Qin Chen, **Qingchun Bai**, Ze Zhou, Xipeng Qiu, and Liang He. [Adaptive Momentum Mixture-of-Experts for Continual Visual Question Answering](https://doi.org/10.1109/TCSVT.2025.3637303). *IEEE Transactions on Circuits and Systems for Video Technology*, 36(4), 4885–4899 (2026, online 2025). (SCI期刊，CCF-B)
+5. <span id="paper-danmaku-entity-relations"></span>**Qingchun Bai**&#42;, Mengmeng Tang, Yang Song, and Jun Xiao. [Extracting entity and relationship interactions from danmaku-video comments using a neural bootstrapping framework](https://doi.org/10.1007/s11227-023-05817-9). *The Journal of Supercomputing*, 80(7), 9894–9916 (2024). (SCI期刊，CCF-C) [PDF 全文]({{ '/files/danmaku-neural-bootstrapping-2024.pdf' | relative_url }})
+6. <span id="paper-cbki"></span>Xianghui Meng, Yang Song, **Qingchun Bai**, and Taoyi Wang. [CBKI: A confidence-based knowledge integration framework for multi-choice machine reading comprehension](https://doi.org/10.1016/j.knosys.2023.110796). *Knowledge-Based Systems*, 277, article 110796 (2023). (SCI期刊，CCF-C)
+7. <span id="paper-trigger-free-event-detection"></span>Mengmeng Tang, Yuanbo Guo, **Qingchun Bai**, and Han Zhang&#42;. [Trigger-free cybersecurity event detection based on contrastive learning](https://doi.org/10.1007/s11227-023-05454-2). *The Journal of Supercomputing*, 79(18), 20984–21007 (2023). (SCI期刊，CCF-C) [PDF 全文]({{ '/files/trigger-free-cybersecurity-event-detection-2023.pdf' | relative_url }})
 8. **Qingchun Bai**&#42;, Jun Xiao, and Jie Zhou. [A weakly supervised knowledge attentive network for aspect-level sentiment classification](https://doi.org/10.1007/s11227-022-04820-w). *The Journal of Supercomputing*, 79(5), 5403–5420 (2023). (SCI期刊，CCF-C)
 9. **Qingchun Bai**, Jie Zhou&#42;, and Liang He. [PG-RNN: Using position-gated recurrent neural networks for aspect-based sentiment classification](https://doi.org/10.1007/s11227-021-04019-5). *The Journal of Supercomputing*, 78(3), 4073–4094 (2022). (SCI期刊)
 10. **Qingchun Bai**, Yuanbin Wu, Jie Zhou, and Liang He. Aligned variational autoencoder for matching danmaku and video storylines. *Neurocomputing*, 454: 228-237 (2021). (SCI期刊)
@@ -28,18 +31,18 @@
 
 ### 中文期刊论文
 
-1. 贾炜, **白庆春**&#42;, 于天贞, 张乐乐. [学习创生：人工智能赋能创新思维发展](https://doi.org/10.13966/j.cnki.kfjyyj.2026.06.004)[J]. *开放教育研究*, 2026, 32(6): 54–61. [PDF 全文]({{ '/files/learning-genesis-ai-creative-thinking-2026.pdf' | relative_url }})
-2. 李学书, **白庆春**. [人工智能时代课程重构的可能图景与行动逻辑](https://d.wanfangdata.com.cn/periodical/kcjcjf202604004)[J]. *课程·教材·教法*, 2026, 46(4): 21–29. (CSSCI)
+1. <span id="paper-learning-genesis"></span>贾炜, **白庆春**&#42;, 于天贞, 张乐乐. [学习创生：人工智能赋能创新思维发展](https://openedu.sou.edu.cn/frontsite/series_details.aspx?id=2840)[J]. *开放教育研究*, 2026, 32(6): 54–61. [PDF 全文]({{ '/files/learning-genesis-ai-creative-thinking-2026.pdf' | relative_url }})
+2. <span id="paper-ai-curriculum-reconstruction"></span>李学书, **白庆春**. [人工智能时代课程重构的可能图景与行动逻辑](https://d.wanfangdata.com.cn/periodical/kcjcjf202604004)[J]. *课程·教材·教法*, 2026, 46(4): 21–29. (CSSCI)
 3. 于天贞, **白庆春**&#42;. [生成式AI语境下教师数智教学领导力的重塑机制研究](https://d.wanfangdata.com.cn/periodical/jxjyky202603009)[J]. *教育学术月刊*, 2026(3): 85–93. (CSSCI扩展)
 4. 张龙飞, 宋扬, **白庆春**. [面向动态知识库的多教师知识问答模型](https://doi.org/10.3969/j.issn.1000-386x.2026.02.027)[J]. *计算机应用与软件*, 2026, 43(2): 204–213.
 5. 付睿云, 吴垠舟, **白庆春**, 陈蕴, 吕泰彧. [CAE技术促进深度学习的理论构建与实证研究](https://doi.org/10.3969/j.issn.1672-545X.2026.01.030)[J]. *装备制造技术*, 2026(1): 116–118.
 6. 褚劲风, **白庆春**&#42;. [基于微博数据的上海红色资源网络关注度文本挖掘研究](https://doi.org/10.3969/j.issn.1004-9479.2025.10.20240441)[J]. *世界地理研究*, 2025, 34(10): 168–181.
-7. 汤萌萌, 郭渊博, 张晗, **白庆春**, 陈庆礼, 张博闻. [基于提示问答数据增强的小样本网络安全事件检测方法](https://doi.org/10.11959/j.issn.1000-436x.2024105)[J]. *通信学报*, 2024, 45(8): 62–74. [PDF 全文]({{ '/files/prompt-qa-event-detection-2024.pdf' | relative_url }})
-8. 付睿云, **白庆春**. [成人数字化转型需要关注的要点：计算思维——基于486名成人学习者的调查](https://zone.cbpt.cnki.net/portal/journal/portal/client/paper/a351d5569ee6fd4360626e6965d016e4)[J]. *中国职业技术教育*, 2024(9): 38–49. (人大复印资料全文转载)
-9. 付睿云, **白庆春**. [COI视域下成人教学低效性分析及其应对措施](https://doi.org/10.3969/j.issn.1006-7353.2024.05.002)[J]. *高等继续教育学报*, 2024, 37(5): 9–14, 27. [PDF 全文]({{ '/files/coi-adult-teaching-2024.pdf' | relative_url }})
-10. 肖君, **白庆春**, 陈沫, 陆璐. [生成式人工智能赋能在线学习场景与实施路径](https://doi.org/10.13811/j.cnki.eer.2023.09.008)[J]. *电化教育研究*, 2023, 44(9): 57–63, 99. (CSSCI) [PDF 全文]({{ '/files/generative-ai-online-learning-2023.pdf' | relative_url }})
+7. <span id="paper-prompt-qa-event-detection"></span>汤萌萌, 郭渊博, 张晗, **白庆春**, 陈庆礼, 张博闻. [基于提示问答数据增强的小样本网络安全事件检测方法](https://doi.org/10.11959/j.issn.1000-436x.2024105)[J]. *通信学报*, 2024, 45(8): 62–74. [PDF 全文]({{ '/files/prompt-qa-event-detection-2024.pdf' | relative_url }})
+8. <span id="paper-adult-computational-thinking"></span>付睿云, **白庆春**. [成人数字化转型需要关注的要点：计算思维——基于486名成人学习者的调查](https://zone.cbpt.cnki.net/portal/journal/portal/client/paper/a351d5569ee6fd4360626e6965d016e4)[J]. *中国职业技术教育*, 2024(9): 38–49. (人大复印资料全文转载)
+9. <span id="paper-coi-adult-teaching"></span>付睿云, **白庆春**. [COI视域下成人教学低效性分析及其应对措施](https://doi.org/10.3969/j.issn.1006-7353.2024.05.002)[J]. *高等继续教育学报*, 2024, 37(5): 9–14, 27. [PDF 全文]({{ '/files/coi-adult-teaching-2024.pdf' | relative_url }})
+10. <span id="paper-generative-ai-online-learning"></span>肖君, **白庆春**, 陈沫, 陆璐. [生成式人工智能赋能在线学习场景与实施路径](https://doi.org/10.13811/j.cnki.eer.2023.09.008)[J]. *电化教育研究*, 2023, 44(9): 57–63, 99. (CSSCI) [PDF 全文]({{ '/files/generative-ai-online-learning-2023.pdf' | relative_url }})
 11. 倪琴, 贺樑, 王英英, **白庆春**, 吴永和&#42;. [人工智能向善：面向未成年人的人工智能应用监管探研——面向未成年人的人工智能技术规范研究（三）](https://doi.org/10.13811/j.cnki.eer.2023.08.005)[J]. *电化教育研究*, 2023, 44(8): 33–41. (CSSCI)
-12. 付睿云, **白庆春**, 吕泰彧. [人工智能教育数据偏见成因机制及家校共治探讨](https://doi.org/10.3969/j.issn.1674-2117.2023.24.027)[J]. *中国信息技术教育*, 2023(24): 75–78. [PDF 全文]({{ '/files/ai-education-data-bias-2023.pdf' | relative_url }})
+12. <span id="paper-ai-education-data-bias"></span>付睿云, **白庆春**, 吕泰彧. [人工智能教育数据偏见成因机制及家校共治探讨](https://doi.org/10.3969/j.issn.1674-2117.2023.24.027)[J]. *中国信息技术教育*, 2023(24): 75–78. [PDF 全文]({{ '/files/ai-education-data-bias-2023.pdf' | relative_url }})
 13. 魏廷江, 倪琴, 高荣, 郝煜佳, **白庆春**. 面向教育大数据的知识追踪研究综述[J]. *上海师范大学学报（自然科学版）*, 2022, 51(02): 171-179.
 14. 朱付保, **白庆春**, 汤萌萌, 朱颢东. 基于MapReduce的数据流频繁项集挖掘算法[J]. *华中师范大学学报（自然科学版）*, 2017, 51(04): 429-434.
 15. 朱付保, 徐显景, **白庆春**, 朱颢东. 基于空间自相关性和模糊集的空间数据噪声点检测算法[J]. *计算机应用与软件*, 2016, 33(03): 264-266.
@@ -50,14 +53,14 @@
 
 ### CCF-A / CCF-B / 重要国际会议论文
 
-1. Qianxi Yu, Yuhao Dan, **Qingchun Bai**, Qin Chen&#42;, Jie Zhou, and Liang He. [REMP: A Structured Event-Probing Benchmark for Long-Horizon Role-Playing Dialogue](https://doi.org/10.18653/2026.findings-emnlp.602). *Findings of the Association for Computational Linguistics: EMNLP 2026*, 12702–12722.
+1. <span id="paper-remp"></span>Qianxi Yu, Yuhao Dan, **Qingchun Bai**, Qin Chen&#42;, Jie Zhou, and Liang He. [REMP: A Structured Event-Probing Benchmark for Long-Horizon Role-Playing Dialogue](https://doi.org/10.18653/2026.findings-emnlp.602). *Findings of the Association for Computational Linguistics: EMNLP 2026*, 12702–12722.
 2. Qi Ding, Ziwei Wang, Jie Zhou, Jing Yang, Qin Chen, **Qingchun Bai**, Liang Dou, and Liang He. [Beyond Rote Memorization: A Cognitive Framework for Tracing Knowledge in Open-World Scenarios](https://doi.org/10.1145/3799682.3839858). *CIKM 2026*, Short Research Paper, 7074–7078.
-3. Yangdi Dai, **Qingchun Bai**, Jingyuan Zhao, Jie Zhou, Liang Dou, Qin Chen&#42;, and Liang He. [MuEmo-R1: Fine-Grained Multimodal Emotion Reasoning via Acoustic-Facial Grounding](https://doi.org/10.1007/978-3-032-38407-2_3). *ICANN 2026*, LNCS 17092, 28–39 (online 2026, volume year 2027). (会议 CCF-C)
-4. Ziwei Wang, Jie Zhou&#42;, Qin Chen, Bo Jiang, **Qingchun Bai**&#42;, Liang Dou, and Liang He. [LLM-KT: Enhancing Large Language Models with Knowledge Tracing via Multi-Level Plug-and-Play Alignment](https://doi.org/10.18653/v1/2026.findings-acl.1781). *Findings of the Association for Computational Linguistics: ACL 2026*, 35775–35792. [PDF 全文]({{ '/files/llm-kt-acl-2026.pdf' | relative_url }})
+3. <span id="paper-muemo-r1"></span>Yangdi Dai, **Qingchun Bai**, Jingyuan Zhao, Jie Zhou, Liang Dou, Qin Chen&#42;, and Liang He. [MuEmo-R1: Fine-Grained Multimodal Emotion Reasoning via Acoustic-Facial Grounding](https://doi.org/10.1007/978-3-032-38407-2_3). *ICANN 2026*, LNCS 17092, 28–39 (online 2026, volume year 2027). (会议 CCF-C)
+4. <span id="paper-llm-kt"></span>Ziwei Wang, Jie Zhou&#42;, Qin Chen, Bo Jiang, **Qingchun Bai**&#42;, Liang Dou, and Liang He. [LLM-KT: Enhancing Large Language Models with Knowledge Tracing via Multi-Level Plug-and-Play Alignment](https://doi.org/10.18653/v1/2026.findings-acl.1781). *Findings of the Association for Computational Linguistics: ACL 2026*, 35775–35792. [PDF 全文]({{ '/files/llm-kt-acl-2026.pdf' | relative_url }})
 5. Yu Ji, Wen Wu&#42;, Xiang Liu, **Qingchun Bai**, Jiabao Zhao, Yunyu Shi, Zhe Huang, and Liang He. [Textbook Content Moderation via Multi-agent Intergenerational Interaction](https://doi.org/10.1007/978-981-92-2759-4_36). *KSEM 2026*, Part I, LNCS 16631, 487–503 (online 2026, volume year 2027). (会议 CCF-C)
 6. Yang Song, Guanghui Han, Xiangge Fu, Zhaofeng Niu, **Qingchun Bai**, and Jiayi Chen. [Mitigating Memory Consistency Bias in Deep Language Models With Memory Augmented Gradient](https://doi.org/10.1109/CCAI69603.2026.11642087). *2026 6th International Conference on Computer Communication and Artificial Intelligence (CCAI)*, 139–144.
-7. Tianyu Huai, Jie Zhou&#42;, Xingjiao Wu, Qin Chen, **Qingchun Bai**, Ze Zhou, and Liang He. [CL-MoE: Enhancing Multimodal Large Language Model with Dual Momentum Mixture-of-Experts for Continual Visual Question Answering](https://doi.org/10.1109/CVPR52734.2025.01826). *CVPR 2025*, 19608–19617. (CCF-A) [PDF 全文]({{ '/files/cl-moe-2025.pdf' | relative_url }})
-8. Shunyu Liu, Jie Zhou&#42;, Qunxi Zhu, Qin Chen, **Qingchun Bai**, Jun Xiao, and Liang He. [Let’s Rectify Step by Step: Improving Aspect-based Sentiment Analysis with Diffusion Models](https://aclanthology.org/2024.lrec-main.902/). *LREC-COLING 2024*, 10324–10335. (会议 CCF-B（COLING）) [PDF 全文]({{ '/files/rectify-step-by-step-coling-2024.pdf' | relative_url }})
+7. <span id="paper-cl-moe"></span>Tianyu Huai, Jie Zhou&#42;, Xingjiao Wu, Qin Chen, **Qingchun Bai**, Ze Zhou, and Liang He. [CL-MoE: Enhancing Multimodal Large Language Model with Dual Momentum Mixture-of-Experts for Continual Visual Question Answering](https://doi.org/10.1109/CVPR52734.2025.01826). *CVPR 2025*, 19608–19617. (CCF-A) [PDF 全文]({{ '/files/cl-moe-2025.pdf' | relative_url }})
+8. <span id="paper-rectify-step-by-step"></span>Shunyu Liu, Jie Zhou&#42;, Qunxi Zhu, Qin Chen, **Qingchun Bai**, Jun Xiao, and Liang He. [Let’s Rectify Step by Step: Improving Aspect-based Sentiment Analysis with Diffusion Models](https://aclanthology.org/2024.lrec-main.902/). *LREC-COLING 2024*, 10324–10335. (会议 CCF-B（COLING）) [PDF 全文]({{ '/files/rectify-step-by-step-coling-2024.pdf' | relative_url }})
 9. Qi Zhang, Jie Zhou, Qin Chen, **Qingchun Bai**, and Liang He. [Enhancing Event-Level Sentiment Analysis with Structured Arguments](https://doi.org/10.1145/3477495.3531784). *SIGIR 2022*, Short Paper, 1944–1949.
 10. Y. Dan, J. Zhou, Q. Chen, **Q. Bai**, and L. He. Enhancing Class Understanding via Prompt-Tuning for Zero-Shot Text Classification. *ICASSP 2022: IEEE International Conference on Acoustics, Speech and Signal Processing*. (CCF-B)
 11. Qi Zhang, Jie Zhou, Qin Chen, **Qingchun Bai**, Jun Xiao, and Liang He. ECNU_ICA at SemEval-2022 Task 10: A Simple and Unified Model for Monolingual and Crosslingual Structured Sentiment Analysis. *SemEval 2022: The 16th International Workshop on Semantic Evaluation*.
@@ -70,19 +73,19 @@
 ### 教育人工智能、在线学习与终身学习方向会议论文
 
 1. Yang Song&#42;, Guanghui Han, Wen Hu, Zhaofeng Niu, **Qingchun Bai**, and Jiayi Chen. [Defending Against Knowledge Forgetting in Intelligent Tutoring System with the Continual Knowledge Reconstructing Approach](https://doi.org/10.1007/978-981-92-1546-1_14). *ICMLSC 2026*, CCIS 2948, 173–185 (online 2026, volume year 2027).
-2. **Qingchun Bai**, Yangrui Zhan, Yang Song, and Tianzhen Yu. [A Core Competency-Driven AI Music Education Architecture: Needs and Challenges from Frontline Teachers](https://doi.org/10.1109/CSTE69562.2026.11649634). *CSTE 2026*, 712–717. [PDF 全文]({{ '/files/ai-music-education-cste-2026.pdf' | relative_url }})
-3. Yangrui Zhan, **Qingchun Bai**&#42;, Yinyinzi Yang, Ningxue Fan, and Yang Song. [Eliciting and Understanding Children's Mental Models of AI-Based Subject Learning Tools](https://doi.org/10.1109/CSTE69562.2026.11649606). *CSTE 2026*, 751–756. [PDF 全文]({{ '/files/children-mental-models-cste-2026.pdf' | relative_url }})
-4. **Qingchun Bai**, Yangrui Zhan, Na Yin, Qiang Shi, Tianzhen Yu, and Yongzhong Zhang. [LLM-Driven Intelligent Companion for Aging in Place: Synergizing Online Learning with Psychological Guardianship](https://doi.org/10.1109/ICETT70124.2026.11666037). *ICETT 2026*, 229–233. [PDF 全文]({{ '/files/intelligent-companion-icett-2026.pdf' | relative_url }})
-5. Tianzhen Yu, Jun Xiao, and **Qingchun Bai**&#42;. [Mining Temporal Behaviors in Mobile Learning: A Study on Emotional Compensation Mechanisms of Urban Elderly Women](https://doi.org/10.1109/ICETT70124.2026.11666225). *ICETT 2026*, 249–254.
-6. **Qingchun Bai** and Yangrui Zhan&#42;. [Striking the Right Chord: How Digital Tools Amplify Student Motivation in Music Education](https://doi.org/10.2991/978-94-6239-630-2_6). *ETMIS 2025*, 48–65 (published 2026). [PDF 全文]({{ '/files/digital-tools-music-education-etmis.pdf' | relative_url }})
-7. Lamei Wang, **Qingchun Bai**&#42;, and Yuanyi Qi. [Paradigm Construction for Human-Machine Dialogic Learning: Model Design, Prompt Strategies, and Implementation Pathways Based on Generative AI](https://doi.org/10.1145/3799457.3799524). *ICIEAI 2025*, 404–410. [PDF 全文]({{ '/files/human-machine-dialogic-learning-icieai.pdf' | relative_url }})
-8. **Qingchun Bai**, Lamei Wang, and Jun Xiao. [AI Tutoring Assistant for E-Learning: Basic Requirements and Framework](https://doi.org/10.1145/3761843.3761876). *ICEMT 2025*, 8–13. [PDF 全文]({{ '/files/ai-tutoring-assistant-icemt-2025.pdf' | relative_url }})
+2. <span id="paper-ai-music-architecture"></span>**Qingchun Bai**, Yangrui Zhan, Yang Song, and Tianzhen Yu. [A Core Competency-Driven AI Music Education Architecture: Needs and Challenges from Frontline Teachers](https://doi.org/10.1109/CSTE69562.2026.11649634). *CSTE 2026*, 712–717. [PDF 全文]({{ '/files/ai-music-education-cste-2026.pdf' | relative_url }})
+3. <span id="paper-children-mental-models"></span>Yangrui Zhan, **Qingchun Bai**&#42;, Yinyinzi Yang, Ningxue Fan, and Yang Song. [Eliciting and Understanding Children's Mental Models of AI-Based Subject Learning Tools](https://doi.org/10.1109/CSTE69562.2026.11649606). *CSTE 2026*, 751–756. [PDF 全文]({{ '/files/children-mental-models-cste-2026.pdf' | relative_url }})
+4. <span id="paper-aging-in-place"></span>**Qingchun Bai**, Yangrui Zhan, Na Yin, Qiang Shi, Tianzhen Yu, and Yongzhong Zhang. [LLM-Driven Intelligent Companion for Aging in Place: Synergizing Online Learning with Psychological Guardianship](https://doi.org/10.1109/ICETT70124.2026.11666037). *ICETT 2026*, 229–233. [PDF 全文]({{ '/files/intelligent-companion-icett-2026.pdf' | relative_url }})
+5. <span id="paper-mobile-learning-emotional-compensation"></span>Tianzhen Yu, Jun Xiao, and **Qingchun Bai**&#42;. [Mining Temporal Behaviors in Mobile Learning: A Study on Emotional Compensation Mechanisms of Urban Elderly Women](https://doi.org/10.1109/ICETT70124.2026.11666225). *ICETT 2026*, 249–254.
+6. <span id="paper-digital-tools-music-education"></span>**Qingchun Bai** and Yangrui Zhan&#42;. [Striking the Right Chord: How Digital Tools Amplify Student Motivation in Music Education](https://doi.org/10.2991/978-94-6239-630-2_6). *ETMIS 2025*, 48–65 (published 2026). [PDF 全文]({{ '/files/digital-tools-music-education-etmis.pdf' | relative_url }})
+7. <span id="paper-human-machine-dialogic-learning"></span>Lamei Wang, **Qingchun Bai**&#42;, and Yuanyi Qi. [Paradigm Construction for Human-Machine Dialogic Learning: Model Design, Prompt Strategies, and Implementation Pathways Based on Generative AI](https://doi.org/10.1145/3799457.3799524). *ICIEAI 2025*, 404–410. [PDF 全文]({{ '/files/human-machine-dialogic-learning-icieai.pdf' | relative_url }})
+8. <span id="paper-ai-tutoring-assistant"></span>**Qingchun Bai**, Lamei Wang, and Jun Xiao. [AI Tutoring Assistant for E-Learning: Basic Requirements and Framework](https://doi.org/10.1145/3761843.3761876). *ICEMT 2025*, 8–13. [PDF 全文]({{ '/files/ai-tutoring-assistant-icemt-2025.pdf' | relative_url }})
 9. Jun Xiao and **Qingchun Bai**. iTutor: Promoting AI Guided Knowledge Interaction in Online Learning. *ISET 2022*.
 
 
 ### 已录用会议论文 / Accepted Conference Papers
 
-1. Qianxi Yu, **Qingchun Bai**, Qin Chen, Jie Zhou, and Liang He. [MemGraph: A Narrative Memory Graph for Long-Term Role-Playing Dialogue](https://openreview.net/forum?id=33XVhNbow1). *NLPCC 2026*, accepted for poster presentation.
+1. <span id="paper-memgraph"></span>Qianxi Yu, **Qingchun Bai**, Qin Chen, Jie Zhou, and Liang He. [MemGraph: A Narrative Memory Graph for Long-Term Role-Playing Dialogue](https://openreview.net/forum?id=33XVhNbow1). *NLPCC 2026*, accepted for poster presentation.
 2. Yuxuan Lai, Yidan Wang, and **Qingchun Bai**&#42;. [Active Example Retrieval based In-context Learning for Chinese Essay Rhetoric Recognition](https://cips-cl.org/static/CCL2026/en/cclProgram/accepted/index.html). *CCL 2026*, accepted for poster presentation.
 
 
