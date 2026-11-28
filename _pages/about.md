@@ -28,6 +28,11 @@ redirect_from:
   </div>
   <ul class="featured-papers" role="list">
     <li>
+      <div class="paper-source"><span>2026</span> 开放教育研究</div>
+      <div><a class="paper-title" href="{{ '/files/learning-genesis-ai-creative-thinking-2026.pdf' | relative_url }}">学习创生：人工智能赋能创新思维发展</a>
+        <p class="paper-authors">贾炜、<strong>白庆春</strong>（通讯作者）、于天贞、张乐乐 · <a href="{{ '/files/learning-genesis-ai-creative-thinking-2026.pdf' | relative_url }}">PDF 全文</a> · <a href="https://doi.org/10.13966/j.cnki.kfjyyj.2026.06.004">DOI</a></p></div>
+    </li>
+    <li>
       <div class="paper-source"><span>2026</span> EMNLP Findings</div>
       <div><a class="paper-title" href="https://doi.org/10.18653/2026.findings-emnlp.602" lang="en">REMP: A Structured Event-Probing Benchmark for Long-Horizon Role-Playing Dialogue</a>
         <p class="paper-authors" lang="en">Qianxi Yu, Yuhao Dan, <strong>Qingchun Bai</strong>, Qin Chen, Jie Zhou, and Liang He</p></div>
