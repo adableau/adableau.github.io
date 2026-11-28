@@ -41,7 +41,7 @@
 8. <span id="paper-adult-computational-thinking"></span>付睿云, **白庆春**. [成人数字化转型需要关注的要点：计算思维——基于486名成人学习者的调查](https://zone.cbpt.cnki.net/portal/journal/portal/client/paper/a351d5569ee6fd4360626e6965d016e4)[J]. *中国职业技术教育*, 2024(9): 38–49. (人大复印资料全文转载)
 9. <span id="paper-coi-adult-teaching"></span>付睿云, **白庆春**. [COI视域下成人教学低效性分析及其应对措施](https://doi.org/10.3969/j.issn.1006-7353.2024.05.002)[J]. *高等继续教育学报*, 2024, 37(5): 9–14, 27. [PDF 全文]({{ '/files/coi-adult-teaching-2024.pdf' | relative_url }})
 10. <span id="paper-generative-ai-online-learning"></span>肖君, **白庆春**, 陈沫, 陆璐. [生成式人工智能赋能在线学习场景与实施路径](https://doi.org/10.13811/j.cnki.eer.2023.09.008)[J]. *电化教育研究*, 2023, 44(9): 57–63, 99. (CSSCI) [PDF 全文]({{ '/files/generative-ai-online-learning-2023.pdf' | relative_url }})
-11. 倪琴, 贺樑, 王英英, **白庆春**, 吴永和&#42;. [人工智能向善：面向未成年人的人工智能应用监管探研——面向未成年人的人工智能技术规范研究（三）](https://doi.org/10.13811/j.cnki.eer.2023.08.005)[J]. *电化教育研究*, 2023, 44(8): 33–41. (CSSCI)
+11. <span id="paper-ai-governance-for-minors"></span>倪琴, 贺樑, 王英英, **白庆春**, 吴永和&#42;. [人工智能向善：面向未成年人的人工智能应用监管探研——面向未成年人的人工智能技术规范研究（三）](https://doi.org/10.13811/j.cnki.eer.2023.08.005)[J]. *电化教育研究*, 2023, 44(8): 33–41. (CSSCI)
 12. <span id="paper-ai-education-data-bias"></span>付睿云, **白庆春**, 吕泰彧. [人工智能教育数据偏见成因机制及家校共治探讨](https://doi.org/10.3969/j.issn.1674-2117.2023.24.027)[J]. *中国信息技术教育*, 2023(24): 75–78. [PDF 全文]({{ '/files/ai-education-data-bias-2023.pdf' | relative_url }})
 13. 魏廷江, 倪琴, 高荣, 郝煜佳, **白庆春**. 面向教育大数据的知识追踪研究综述[J]. *上海师范大学学报（自然科学版）*, 2022, 51(02): 171-179.
 14. 朱付保, **白庆春**, 汤萌萌, 朱颢东. 基于MapReduce的数据流频繁项集挖掘算法[J]. *华中师范大学学报（自然科学版）*, 2017, 51(04): 429-434.
