@@ -3,10 +3,15 @@ layout: archive
 title: "Teaching"
 permalink: /teaching/
 author_profile: true
+redirect_from:
+  - /teaching/2014-spring-teaching-1
+  - /teaching/2015-spring-teaching-1
 ---
 
-{% include base_path %}
-
-{% for post in site.teaching reversed %}
-  {% include archive-single.html %}
+{% assign courses = site.teaching | sort: "order" %}
+{% for course in courses %}
+<section class="teaching-entry">
+  <h2><a href="{{ course.url | relative_url }}">{{ course.title }}</a></h2>
+  {{ course.content | markdownify }}
+</section>
 {% endfor %}

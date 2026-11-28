@@ -15,4 +15,6 @@ author_profile: true
 {% include selected-publications.md %}
 {% endcapture %}
 
-{{ selected_publications | markdownify }}
+<div class="publication-list">
+  {{ selected_publications | markdownify }}
+</div>
