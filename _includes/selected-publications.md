@@ -25,7 +25,7 @@
 8. <span id="paper-trigger-free-event-detection"></span>Mengmeng Tang, Yuanbo Guo, **Qingchun Bai**, and Han Zhang&#42;. [Trigger-free cybersecurity event detection based on contrastive learning](https://doi.org/10.1007/s11227-023-05454-2). *The Journal of Supercomputing*, 79(18), 20984–21007 (2023). (SCI期刊，CCF-C) [PDF 全文]({{ '/files/trigger-free-cybersecurity-event-detection-2023.pdf' | relative_url }})
 9. **Qingchun Bai**&#42;, Jun Xiao, and Jie Zhou. [A weakly supervised knowledge attentive network for aspect-level sentiment classification](https://doi.org/10.1007/s11227-022-04820-w). *The Journal of Supercomputing*, 79(5), 5403–5420 (2023). (SCI期刊，CCF-C)
 10. **Qingchun Bai**, Jie Zhou&#42;, and Liang He. [PG-RNN: Using position-gated recurrent neural networks for aspect-based sentiment classification](https://doi.org/10.1007/s11227-021-04019-5). *The Journal of Supercomputing*, 78(3), 4073–4094 (2022). (SCI期刊)
-11. **Qingchun Bai**, Yuanbin Wu, Jie Zhou, and Liang He. Aligned variational autoencoder for matching danmaku and video storylines. *Neurocomputing*, 454: 228-237 (2021). (SCI期刊)
+11. **Qingchun Bai**, Yuanbin Wu, Jie Zhou, and Liang He. [Aligned variational autoencoder for matching danmaku and video storylines](https://doi.org/10.1016/j.neucom.2021.04.118). *Neurocomputing*, 454: 228-237 (2021). (SCI期刊)
 12. **Qingchun Bai**, Kai Wei, Jie Zhou, Chao Xiong, Yuanbin Wu, Xin Lin, and Liang He. [Entity-level sentiment prediction in Danmaku video interaction](https://doi.org/10.1007/s11227-021-03652-4). *Journal of Supercomputing*, 77(9): 9474-9493 (2021). (SCI期刊) [PDF 全文]({{ '/files/danmaku-entity-level-sentiment-2021.pdf' | relative_url }})
 13. **Qingchun Bai**, Qinmin Vivian Hu, Linhui Ge, and Liang He. [Stories That Big Danmaku Data Can Tell as a New Media](https://doi.org/10.1109/ACCESS.2019.2909054). *IEEE Access*, 7, 53509–53519 (2019). (SCI期刊) [PDF 全文](https://ieeexplore.ieee.org/ielx7/6287639/8600701/08681067.pdf)
 
@@ -44,12 +44,12 @@
 10. <span id="paper-generative-ai-online-learning"></span>肖君, **白庆春**, 陈沫, 陆璐. [生成式人工智能赋能在线学习场景与实施路径](https://doi.org/10.13811/j.cnki.eer.2023.09.008)[J]. *电化教育研究*, 2023, 44(9): 57–63, 99. (CSSCI) [PDF 全文]({{ '/files/generative-ai-online-learning-2023.pdf' | relative_url }})
 11. <span id="paper-ai-governance-for-minors"></span>倪琴, 贺樑&#42;, 王英英, **白庆春**, 吴永和. [人工智能向善：面向未成年人的人工智能应用监管探研——面向未成年人的人工智能技术规范研究（三）](https://doi.org/10.13811/j.cnki.eer.2023.08.005)[J]. *电化教育研究*, 2023, 44(8): 33–41. (CSSCI) [PDF 全文]({{ '/files/ai-governance-for-minors-2023.pdf' | relative_url }})
 12. <span id="paper-ai-education-data-bias"></span>付睿云, **白庆春**, 吕泰彧. [人工智能教育数据偏见成因机制及家校共治探讨](https://doi.org/10.3969/j.issn.1674-2117.2023.24.027)[J]. *中国信息技术教育*, 2023(24): 75–78. [PDF 全文]({{ '/files/ai-education-data-bias-2023.pdf' | relative_url }})
-13. 魏廷江, 倪琴, 高荣, 郝煜佳, **白庆春**. 面向教育大数据的知识追踪研究综述[J]. *上海师范大学学报（自然科学版）*, 2022, 51(02): 171-179. [PDF 全文]({{ '/files/education-big-data-knowledge-tracing-2022.pdf' | relative_url }})
-14. 朱付保, **白庆春**, 汤萌萌, 朱颢东. 基于MapReduce的数据流频繁项集挖掘算法[J]. *华中师范大学学报（自然科学版）*, 2017, 51(04): 429-434.
-15. 朱付保, 徐显景, **白庆春**, 朱颢东. 基于空间自相关性和模糊集的空间数据噪声点检测算法[J]. *计算机应用与软件*, 2016, 33(03): 264-266.
-16. 朱付保, 徐显景, **白庆春**, 朱颢东. 基于数据集对象平均离群因子的离群点选择算法[J]. *微电子学与计算机*, 2016, 33(01): 131-134, 139.
-17. 朱付保, **白庆春**, 汤萌萌, 朱颢东. 基于改进Apriori算法的铁路轨道质量分析与评价[J]. *微电子学与计算机*, 2015, 32(10): 159-162.
-18. 朱付保, 徐显景, **白庆春**, 朱颢东. 基于粗糙集理论的模糊C-means高维数据聚类算法[J]. *华中师范大学学报（自然科学版）*, 2015, 49(04): 511-514, 537.
+13. 魏廷江, 倪琴, 高荣, 郝煜佳, **白庆春**. [面向教育大数据的知识追踪研究综述](https://doi.wanfangdata.com.cn/10.3969/J.ISSN.1000-5137.2022.02.006)[J]. *上海师范大学学报（自然科学版）*, 2022, 51(02): 171-179. [PDF 全文]({{ '/files/education-big-data-knowledge-tracing-2022.pdf' | relative_url }})
+14. 朱付保, **白庆春**, 汤萌萌, 朱颢东. [基于MapReduce的数据流频繁项集挖掘算法](https://journal.ccnu.edu.cn/zk/CN/abstract/abstract7966.shtml)[J]. *华中师范大学学报（自然科学版）*, 2017, 51(04): 429-434.
+15. 朱付保, 徐显景, **白庆春**, 朱颢东. 基于空间自相关性和模糊集的空间数据噪声点检测算法[J]. *计算机应用与软件*, 2016, 33(03): 264-266. [Google 学术](https://scholar.google.com/scholar?q=%22%E5%9F%BA%E4%BA%8E%E7%A9%BA%E9%97%B4%E8%87%AA%E7%9B%B8%E5%85%B3%E6%80%A7%E5%92%8C%E6%A8%A1%E7%B3%8A%E9%9B%86%E7%9A%84%E7%A9%BA%E9%97%B4%E6%95%B0%E6%8D%AE%E5%99%AA%E5%A3%B0%E7%82%B9%E6%A3%80%E6%B5%8B%E7%AE%97%E6%B3%95%22)
+16. 朱付保, 徐显景, **白庆春**, 朱颢东. [基于数据集对象平均离群因子的离群点选择算法](https://mc.spacejournal.cn/en/article/id/bb424e82-7cda-4829-981e-f75fa491b06d)[J]. *微电子学与计算机*, 2016, 33(01): 131-134, 139.
+17. 朱付保, **白庆春**, 汤萌萌, 朱颢东. 基于改进Apriori算法的铁路轨道质量分析与评价[J]. *微电子学与计算机*, 2015, 32(10): 159-162. [Google 学术](https://scholar.google.com/scholar?q=%22%E5%9F%BA%E4%BA%8E%E6%94%B9%E8%BF%9BApriori%E7%AE%97%E6%B3%95%E7%9A%84%E9%93%81%E8%B7%AF%E8%BD%A8%E9%81%93%E8%B4%A8%E9%87%8F%E5%88%86%E6%9E%90%E4%B8%8E%E8%AF%84%E4%BB%B7%22)
+18. 朱付保, 徐显景, **白庆春**, 朱颢东. [基于粗糙集理论的模糊C-means高维数据聚类算法](https://journal.ccnu.edu.cn/zk/CN/abstract/abstract7675.shtml)[J]. *华中师范大学学报（自然科学版）*, 2015, 49(04): 511-514, 537.
 
 
 ### CCF-A / CCF-B / 重要国际会议论文
@@ -63,12 +63,12 @@
 7. <span id="paper-cl-moe"></span>Tianyu Huai, Jie Zhou&#42;, Xingjiao Wu, Qin Chen, **Qingchun Bai**, Ze Zhou, and Liang He. [CL-MoE: Enhancing Multimodal Large Language Model with Dual Momentum Mixture-of-Experts for Continual Visual Question Answering](https://doi.org/10.1109/CVPR52734.2025.01826). *CVPR 2025*, 19608–19617. (CCF-A) [PDF 全文]({{ '/files/cl-moe-2025.pdf' | relative_url }})
 8. <span id="paper-rectify-step-by-step"></span>Shunyu Liu, Jie Zhou&#42;, Qunxi Zhu, Qin Chen, **Qingchun Bai**, Jun Xiao, and Liang He. [Let’s Rectify Step by Step: Improving Aspect-based Sentiment Analysis with Diffusion Models](https://aclanthology.org/2024.lrec-main.902/). *LREC-COLING 2024*, 10324–10335. (会议 CCF-B（COLING）) [PDF 全文]({{ '/files/rectify-step-by-step-coling-2024.pdf' | relative_url }})
 9. Qi Zhang, Jie Zhou, Qin Chen, **Qingchun Bai**, and Liang He. [Enhancing Event-Level Sentiment Analysis with Structured Arguments](https://doi.org/10.1145/3477495.3531784). *SIGIR 2022*, Short Paper, 1944–1949.
-10. Y. Dan, J. Zhou, Q. Chen, **Q. Bai**, and L. He. Enhancing Class Understanding via Prompt-Tuning for Zero-Shot Text Classification. *ICASSP 2022: IEEE International Conference on Acoustics, Speech and Signal Processing*. (CCF-B)
-11. Qi Zhang, Jie Zhou, Qin Chen, **Qingchun Bai**, Jun Xiao, and Liang He. ECNU_ICA at SemEval-2022 Task 10: A Simple and Unified Model for Monolingual and Crosslingual Structured Sentiment Analysis. *SemEval 2022: The 16th International Workshop on Semantic Evaluation*.
-12. Qi Zhang, Jie Zhou, Qin Chen, **Qingchun Bai**, Jun Xiao, and Liang He. A Knowledge-Enhanced Adversarial Model for Cross-lingual Structured Sentiment Analysis. *IJCNN 2022: International Joint Conference on Neural Networks*. (CCF-C)
-13. **Qingchun Bai**, Kai Wei, Mengwei Chen, Qinmin Hu, and Liang He. Mining Temporal Discriminant Frames via Joint Matrix Factorization: A Case Study of Illegal Immigration in the U.S. News Media. *KSEM 2018: International Conference on Knowledge Science, Engineering and Management*, 260-267. (CCF-C)
-14. **Qingchun Bai**, Jiayi Chen, Qinmin Hu, and Liang He. ECNU at CLEF PIR 2018: Evaluation of Personalized Information Retrieval. *Conference and Labs of the Evaluation Forum*, 2018. [PDF 全文]({{ '/files/ecnu-clef-pir-2018.pdf' | relative_url }})
-15. **Qingchun Bai**, Qinmin Hu, Faming Fang, and Liang He. Topic Detection with Danmaku: A Time-Sync Joint NMF Approach. *DEXA 2018: Database and Expert Systems Applications*, 428-435. (CCF-C)
+10. Y. Dan, J. Zhou, Q. Chen, **Q. Bai**, and L. He. [Enhancing Class Understanding via Prompt-Tuning for Zero-Shot Text Classification](https://doi.org/10.1109/ICASSP43922.2022.9746200). *ICASSP 2022: IEEE International Conference on Acoustics, Speech and Signal Processing*. (CCF-B)
+11. Qi Zhang, Jie Zhou, Qin Chen, **Qingchun Bai**, Jun Xiao, and Liang He. [ECNU_ICA at SemEval-2022 Task 10: A Simple and Unified Model for Monolingual and Crosslingual Structured Sentiment Analysis](https://aclanthology.org/2022.semeval-1.186/). *SemEval 2022: The 16th International Workshop on Semantic Evaluation*.
+12. Qi Zhang, Jie Zhou, Qin Chen, **Qingchun Bai**, Jun Xiao, and Liang He. [A Knowledge-Enhanced Adversarial Model for Cross-lingual Structured Sentiment Analysis](https://doi.org/10.1109/IJCNN55064.2022.9892801). *IJCNN 2022: International Joint Conference on Neural Networks*. (CCF-C)
+13. **Qingchun Bai**, Kai Wei, Mengwei Chen, Qinmin Hu, and Liang He. [Mining Temporal Discriminant Frames via Joint Matrix Factorization: A Case Study of Illegal Immigration in the U.S. News Media](https://doi.org/10.1007/978-3-319-99365-2_23). *KSEM 2018: International Conference on Knowledge Science, Engineering and Management*, 260-267. (CCF-C)
+14. **Qingchun Bai**, Jiayi Chen, Qinmin Hu, and Liang He. [ECNU at CLEF PIR 2018: Evaluation of Personalized Information Retrieval](https://ceur-ws.org/Vol-2125/paper_72.pdf). *Conference and Labs of the Evaluation Forum*, 2018. [PDF 全文]({{ '/files/ecnu-clef-pir-2018.pdf' | relative_url }})
+15. **Qingchun Bai**, Qinmin Hu, Faming Fang, and Liang He. [Topic Detection with Danmaku: A Time-Sync Joint NMF Approach](https://doi.org/10.1007/978-3-319-98812-2_39). *DEXA 2018: Database and Expert Systems Applications*, 428-435. (CCF-C)
 
 
 ### 教育人工智能、在线学习与终身学习方向会议论文
@@ -81,7 +81,7 @@
 6. <span id="paper-digital-tools-music-education"></span>**Qingchun Bai** and Yangrui Zhan&#42;. [Striking the Right Chord: How Digital Tools Amplify Student Motivation in Music Education](https://doi.org/10.2991/978-94-6239-630-2_6). *ETMIS 2025*, 48–65 (published 2026). [PDF 全文]({{ '/files/digital-tools-music-education-etmis.pdf' | relative_url }})
 7. <span id="paper-human-machine-dialogic-learning"></span>Lamei Wang, **Qingchun Bai**&#42;, and Yuanyi Qi. [Paradigm Construction for Human-Machine Dialogic Learning: Model Design, Prompt Strategies, and Implementation Pathways Based on Generative AI](https://doi.org/10.1145/3799457.3799524). *ICIEAI 2025*, 404–410. [PDF 全文]({{ '/files/human-machine-dialogic-learning-icieai.pdf' | relative_url }})
 8. <span id="paper-ai-tutoring-assistant"></span>**Qingchun Bai**, Lamei Wang, and Jun Xiao. [AI Tutoring Assistant for E-Learning: Basic Requirements and Framework](https://doi.org/10.1145/3761843.3761876). *ICEMT 2025*, 8–13. [PDF 全文]({{ '/files/ai-tutoring-assistant-icemt-2025.pdf' | relative_url }})
-9. Jun Xiao and **Qingchun Bai**. iTutor: Promoting AI Guided Knowledge Interaction in Online Learning. *ISET 2022*.
+9. Jun Xiao and **Qingchun Bai**. [iTutor: Promoting AI Guided Knowledge Interaction in Online Learning](https://doi.org/10.1109/ISET55194.2022.00061). *ISET 2022*.
 
 
 ### 已录用会议论文 / Accepted Conference Papers
@@ -91,12 +91,12 @@
 
 ### 著作章节 / Book Chapters
 
-1. 褚劲风, **白庆春**. 上海红色资源网络传播指数研究. 载潘敏、权衡主编，*上海市红色资源传承弘扬和保护利用蓝皮书（2023—2024）*，上海社会科学院出版社，2025，第 B.16 章.
+1. 褚劲风, **白庆春**. 上海红色资源网络传播指数研究. 载潘敏、权衡主编，*上海市红色资源传承弘扬和保护利用蓝皮书（2023—2024）*，上海社会科学院出版社，2025，第 B.16 章. [Google 学术](https://scholar.google.com/scholar?q=%22%E4%B8%8A%E6%B5%B7%E7%BA%A2%E8%89%B2%E8%B5%84%E6%BA%90%E7%BD%91%E7%BB%9C%E4%BC%A0%E6%92%AD%E6%8C%87%E6%95%B0%E7%A0%94%E7%A9%B6%22)
 
 
 ### 其他会议论文
 
-1. Fubao Zhu, Xiaoqi Huo, Xianjing Xu, and **Qingchun Bai**. The design and implementation of emergency Web GIS system based on Flex applications. In *Proceedings of 2013 International Conference on Sport Science and Computer Science*, Hong Kong Education Society, 2013: 8.
+1. Fubao Zhu, Xiaoqi Huo, Xianjing Xu, and **Qingchun Bai**. [The design and implementation of emergency Web GIS system based on Flex applications](https://openalex.org/works/W2314342191). In *Advances in Sport Science and Computer Science* (CCCS 2013), WIT Press, 2014, pp. 133–140.
 
 ## 参编教材 / Textbooks
 {: #textbooks}
