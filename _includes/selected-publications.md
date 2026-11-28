@@ -15,7 +15,7 @@
 
 ### SCI / 国际期刊论文
 
-1. <span id="paper-active-example-retrieval"></span>Yuxuan Lai, Yidan Wang, and **Qingchun Bai**&#42;. [Active Example Retrieval based In-context Learning for Chinese Essay Rhetoric Recognition](https://doi.org/10.3724/2096-7004.di.2026.0370). *Data Intelligence*, online October 21, 2026.
+1. <span id="paper-active-example-retrieval"></span>Yuxuan Lai, Yidan Wang, and **Qingchun Bai**&#42;. [Active Example Retrieval based In-context Learning for Chinese Essay Rhetoric Recognition](https://doi.org/10.3724/2096-7004.di.2026.0370). *Data Intelligence*, online October 21, 2026. （中科院计算机科学 2 区，2025 版，WoS ESCI）
 2. <span id="paper-llm-tutor-survey"></span>**Qingchun Bai**, Jie Zhou, Qin Chen, Yuxuan Lai, Junru Zhu, Tianzhen Yu, Yanyun Zhong, and Qiang Shi&#42;. [What makes an LLM a tutor? A component-centric survey of LLM-based and agentic tutoring systems](https://doi.org/10.1007/s44336-026-00047-y). *Vicinagearth*, 3(1), article 16 (2026).
 3. Yunxing Lu, Xiaohan Wang, **Qingchun Bai**, Qiang Shi, Yiman Song, Lin Zhou, Zhenhua Wu&#42;, and Hongju Mao&#42;. [Deep-Learning-Assisted Integrated Microfluidic Platform for Automated Analysis of EV RNA Mutations](https://doi.org/10.3390/mi17101193). *Micromachines*, 17(10), article 1193 (2026).
 4. <span id="paper-llm-personality"></span>Yuhao Dan, Lang Yu, Jiaju Lin, Qin Chen, Jie Zhou, Junfeng Tian, **Qingchun Bai**, and Liang He. [A mechanistic interpretability perspective on personality in large language models](https://doi.org/10.1016/j.ipm.2026.104962). *Information Processing & Management*, 63(8), article 104962 (2026). (SCI期刊，CCF-B)
