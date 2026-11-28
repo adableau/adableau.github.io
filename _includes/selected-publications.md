@@ -1,22 +1,16 @@
-### 代表性论著 / Selected Publications
-
 <nav class="publication-nav" aria-label="成果分类">
-  <a href="#textbooks">教材</a>
-  <a href="#papers">期刊与会议论文</a>
+  <a href="#papers">学术论文与著作章节</a>
+  <a href="#textbooks">参编教材</a>
   <a href="#standards">国家标准</a>
   <a href="#awards">获奖与荣誉</a>
 </nav>
 
-#### 参编教材 / Textbooks
-{: #textbooks}
-
-- 《数据结构》，参编。
-- 《人工智能技术应用》，参编。
-
-#### SCI / 国际期刊论文
+## 学术论文与著作章节 / Papers and Book Chapters
 {: #papers}
 
 &#42; 通讯作者 / Corresponding author
+
+### SCI / 国际期刊论文
 
 1. **Qingchun Bai**, Jie Zhou, Qin Chen, Yuxuan Lai, Junru Zhu, Tianzhen Yu, Yanyun Zhong, and Qiang Shi&#42;. [What makes an LLM a tutor? A component-centric survey of LLM-based and agentic tutoring systems](https://doi.org/10.1007/s44336-026-00047-y). *Vicinagearth*, 3(1), article 16 (2026).
 2. Yunxing Lu, Xiaohan Wang, **Qingchun Bai**, Qiang Shi, Yiman Song, Lin Zhou, Zhenhua Wu&#42;, and Hongju Mao&#42;. [Deep-Learning-Assisted Integrated Microfluidic Platform for Automated Analysis of EV RNA Mutations](https://doi.org/10.3390/mi17101193). *Micromachines*, 17(10), article 1193 (2026).
@@ -32,7 +26,7 @@
 12. **Qingchun Bai**, Qinmin Vivian Hu, Linhui Ge, and Liang He. Stories That Big Danmaku Data Can Tell as a New Media. *IEEE Access*, 2019: 53509-53519. (SCI期刊)
 
 
-#### 中文期刊论文
+### 中文期刊论文
 
 1. 贾炜, **白庆春**&#42;, 于天贞, 张乐乐. [学习创生：人工智能赋能创新思维发展](https://doi.org/10.13966/j.cnki.kfjyyj.2026.06.004)[J]. *开放教育研究*, 2026, 32(6): 54–61.
 2. 李学书, **白庆春**. [人工智能时代课程重构的可能图景与行动逻辑](https://d.wanfangdata.com.cn/periodical/kcjcjf202604004)[J]. *课程·教材·教法*, 2026, 46(4): 21–29. (CSSCI)
@@ -54,7 +48,7 @@
 18. 朱付保, 徐显景, **白庆春**, 朱颢东. 基于粗糙集理论的模糊C-means高维数据聚类算法[J]. *华中师范大学学报（自然科学版）*, 2015, 49(04): 511-514, 537.
 
 
-#### CCF-A / CCF-B / 重要国际会议论文
+### CCF-A / CCF-B / 重要国际会议论文
 
 1. Qianxi Yu, Yuhao Dan, **Qingchun Bai**, Qin Chen&#42;, Jie Zhou, and Liang He. [REMP: A Structured Event-Probing Benchmark for Long-Horizon Role-Playing Dialogue](https://doi.org/10.18653/2026.findings-emnlp.602). *Findings of the Association for Computational Linguistics: EMNLP 2026*, 12702–12722.
 2. Qi Ding, Ziwei Wang, Jie Zhou, Jing Yang, Qin Chen, **Qingchun Bai**, Liang Dou, and Liang He. [Beyond Rote Memorization: A Cognitive Framework for Tracing Knowledge in Open-World Scenarios](https://doi.org/10.1145/3799682.3839858). *CIKM 2026*, Short Research Paper, 7074–7078.
@@ -73,7 +67,7 @@
 15. **Qingchun Bai**, Qinmin Hu, Faming Fang, and Liang He. Topic Detection with Danmaku: A Time-Sync Joint NMF Approach. *DEXA 2018: Database and Expert Systems Applications*, 428-435. (CCF-C)
 
 
-#### 教育人工智能、在线学习与终身学习方向会议论文
+### 教育人工智能、在线学习与终身学习方向会议论文
 
 1. Yang Song&#42;, Guanghui Han, Wen Hu, Zhaofeng Niu, **Qingchun Bai**, and Jiayi Chen. [Defending Against Knowledge Forgetting in Intelligent Tutoring System with the Continual Knowledge Reconstructing Approach](https://doi.org/10.1007/978-981-92-1546-1_14). *ICMLSC 2026*, CCIS 2948, 173–185 (online 2026, volume year 2027).
 2. **Qingchun Bai**, Yangrui Zhan, Yang Song, and Tianzhen Yu. [A Core Competency-Driven AI Music Education Architecture: Needs and Challenges from Frontline Teachers](https://doi.org/10.1109/CSTE69562.2026.11649634). *CSTE 2026*, 712–717.
@@ -86,24 +80,28 @@
 9. Jun Xiao and **Qingchun Bai**. iTutor: Promoting AI Guided Knowledge Interaction in Online Learning. *ISET 2022*.
 
 
-#### 已录用会议论文 / Accepted Conference Papers
+### 已录用会议论文 / Accepted Conference Papers
 
 1. Qianxi Yu, **Qingchun Bai**, Qin Chen, Jie Zhou, and Liang He. [MemGraph: A Narrative Memory Graph for Long-Term Role-Playing Dialogue](https://openreview.net/forum?id=33XVhNbow1). *NLPCC 2026*, accepted for poster presentation.
 2. Yuxuan Lai, Yidan Wang, and **Qingchun Bai**&#42;. [Active Example Retrieval based In-context Learning for Chinese Essay Rhetoric Recognition](https://cips-cl.org/static/CCL2026/en/cclProgram/accepted/index.html). *CCL 2026*, accepted for poster presentation.
 
 
-#### 著作章节 / Book Chapters
+### 著作章节 / Book Chapters
 
 1. 褚劲风, **白庆春**. 上海红色资源网络传播指数研究. 载潘敏、权衡主编，*上海市红色资源传承弘扬和保护利用蓝皮书（2023—2024）*，上海社会科学院出版社，2025，第 B.16 章.
 
 
-#### 其他会议论文
+### 其他会议论文
 
 1. Fubao Zhu, Xiaoqi Huo, Xianjing Xu, and **Qingchun Bai**. The design and implementation of emergency Web GIS system based on Flex applications. In *Proceedings of 2013 International Conference on Sport Science and Computer Science*, Hong Kong Education Society, 2013: 8.
 
----
+## 参编教材 / Textbooks
+{: #textbooks}
 
-### 国家标准研制 / National Standards
+- 《数据结构》，参编。
+- 《人工智能技术应用》，参编。
+
+## 国家标准研制 / National Standards
 {: #standards}
 
 白庆春参与了国家标准化指导性技术文件《人工智能教育应用系统》全部五个部分的起草。**第 5 部分《非学历教育》**由上海开放大学牵头起草，白庆春在主要起草人中列第 2 位，负责非学历教育应用场景分析、技术要求起草与草案修订。
@@ -118,10 +116,10 @@
 | 第 4 部分　职业教育 | [20256698-Z-469](https://std.samr.gov.cn/gb/search/gbDetailed?id=447CCCE152404ECDE06397BE0A0AB363) |
 | 第 5 部分　非学历教育 | [20256699-Z-469](https://std.samr.gov.cn/gb/search/gbDetailed?id=447CCCE152414ECDE06397BE0A0AB363) |
 
-### 获奖与荣誉 / Selected Awards and Honors
+## 获奖与荣誉 / Selected Awards and Honors
 {: #awards}
 
-#### 教学与科研成果 / Teaching and Research Awards
+### 教学与科研成果 / Teaching and Research Awards
 
 - **2026.09 · 第八届“匠心筑梦 领航未来”全国高校教师技能创新大赛全国赛三等奖**。《岗位需求驱动的〈人工智能基础〉课程教学创新实践》，第一署名。授奖单位为全国高校教师技能创新大赛组委会。
 - **2026 · 上海开放大学校级教学成果奖一等奖**。《HyFlex-AI 协同驱动：人工智能与数字教育创新助力教师发展培训体系创新与实践》，第四完成人。
@@ -136,12 +134,12 @@
 - **2024 · 上海开放大学优秀科研成果二等奖**。获奖论文为 *A weakly supervised knowledge attentive network for aspect-level sentiment classification*。
 - **2024 · 中国教育技术协会首届教育数字人大赛智能助学赛道一等奖**。上海开放大学团队获奖。
 
-#### 个人荣誉 / Individual Honors
+### 个人荣誉 / Individual Honors
 
 - **2024**　上海开放大学五四青年奖。
 - **2024**　上海开放大学 2022—2023 年度科研先进工作者。
 
-#### 指导学生获奖 / Student Awards under Supervision
+### 指导学生获奖 / Student Awards under Supervision
 
 - **2026.06 · 第十八届上海市大学生计算机应用能力大赛优胜奖**。《智穗守望者—基于无人机大数据的 AI 稻麦倒伏精准监测系统》，指导教师为白庆春、石强（白庆春排名第一）。授奖单位为上海市教育委员会。
 - **2023**　世界 5G 大会 5G 应用设计揭榜赛高校组优秀奖。

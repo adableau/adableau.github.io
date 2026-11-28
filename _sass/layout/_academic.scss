@@ -21,16 +21,7 @@ html { font-size: 100%; }
   margin-bottom: 1rem;
 }
 
-.academic-profile {
-  padding: 1rem 1.25rem;
-  border-inline-start: 3px solid var(--academic-accent);
-  background: var(--academic-tint);
-}
-
-.page__content .academic-profile p { margin: 0 0 .65rem; }
-.page__content .academic-profile p:last-child { margin-bottom: 0; }
-
-.academic-profile [lang="en"], .academic-translation {
+.academic-translation {
   color: var(--academic-muted);
   font-size: .94rem;
   line-height: 1.55;
@@ -39,7 +30,7 @@ html { font-size: 100%; }
 .publication-list, .teaching-entry { line-height: 1.6; }
 .publication-list, .teaching-entry, .talk-entry { overflow-wrap: break-word; }
 
-.publication-list h3 {
+.publication-list h2 {
   margin: 2rem 0 .8rem;
   border-top: 2px solid var(--academic-rule);
   padding-top: 1rem;
@@ -47,7 +38,7 @@ html { font-size: 100%; }
   line-height: 1.35;
 }
 
-.publication-list h4 {
+.publication-list h3 {
   margin: 1.5rem 0 .5rem;
   color: var(--academic-accent);
   font-size: 1.02rem;
@@ -120,6 +111,113 @@ html { font-size: 100%; }
 
 @media (max-width: 40em) {
   .page__title { font-size: 1.45rem; }
-  .academic-profile { padding: .85rem 1rem; }
   .talk-entry { grid-template-columns: 1fr; gap: .1rem; }
+}
+
+/* Homepage: a short profile, selected citations, then other academic work. */
+.academic-home {
+  max-width: 52rem;
+  line-height: 1.6;
+}
+
+.academic-home section[id] { scroll-margin-top: 5rem; }
+
+.academic-home h2 {
+  margin: 0;
+  padding: 0;
+  border: 0;
+  font-size: 1.22rem;
+  line-height: 1.4;
+}
+.academic-home h2 span {
+  display: inline-block;
+  margin-inline-start: .45rem;
+  color: var(--academic-muted);
+  font-size: .9rem;
+  font-weight: 400;
+}
+
+.academic-home .profile-intro { margin-bottom: 2rem; }
+.academic-home .profile-intro p { margin: 0 0 .6rem; }
+.academic-home .profile-role { color: var(--academic-accent); font-weight: 600; }
+.profile-intro summary {
+  width: fit-content;
+  cursor: pointer;
+  color: var(--academic-accent);
+  font-size: .92rem;
+}
+.academic-home .profile-intro details p {
+  margin-top: .55rem;
+  color: var(--academic-muted);
+}
+.home-section-head {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: baseline;
+  justify-content: space-between;
+  gap: .3rem 1rem;
+  border-bottom: 2px solid var(--academic-accent);
+  padding-bottom: .65rem;
+}
+.academic-home a {
+  color: var(--academic-accent);
+  text-underline-offset: .17em;
+  text-decoration-thickness: 1px;
+}
+.academic-home .home-more { font-size: .92rem; }
+.academic-home .featured-papers {
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+.featured-papers li {
+  display: grid;
+  grid-template-columns: 8.4rem minmax(0, 1fr);
+  gap: .25rem 1.25rem;
+  margin: 0;
+  padding: 1rem 0;
+  border-bottom: 1px solid var(--academic-rule);
+}
+.paper-source {
+  color: var(--academic-accent);
+  font-size: .9rem;
+  line-height: 1.45;
+}
+.paper-source span {
+  display: block;
+  color: var(--academic-muted);
+  font-variant-numeric: tabular-nums;
+}
+.academic-home .paper-title {
+  color: inherit;
+  font-weight: 650;
+  text-decoration: none;
+}
+.academic-home .paper-title:hover, .academic-home .paper-title:focus-visible {
+  color: var(--academic-accent);
+  text-decoration: underline;
+}
+.academic-home .paper-authors {
+  margin: .25rem 0 0;
+  color: var(--academic-muted);
+  font-size: .9rem;
+  line-height: 1.5;
+}
+.home-detail {
+  display: grid;
+  grid-template-columns: 12.5rem minmax(0, 1fr);
+  gap: .45rem 1.25rem;
+  padding: 1.15rem 0;
+  border-bottom: 1px solid var(--academic-rule);
+}
+.academic-home .home-detail h2 { font-size: 1.08rem; }
+.academic-home .home-detail h2 span { display: block; margin: .15rem 0 0; }
+.academic-home .home-detail p { margin: 0; }
+.home-detail .home-more { display: inline-block; margin-top: .3rem; }
+
+@media (max-width: 44em) {
+  .academic-home .profile-intro { margin-bottom: 1.4rem; }
+  .featured-papers li, .home-detail { grid-template-columns: minmax(0, 1fr); }
+  .paper-source span { display: inline; margin-inline-end: .45rem; }
+  .academic-home .home-detail h2 span { display: inline; margin-inline-start: .4rem; }
 }
