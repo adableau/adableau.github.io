@@ -13,11 +13,11 @@ redirect_from:
 <section class="profile-intro" aria-label="个人简介">
   <p class="profile-role">白庆春（Qingchun Bai），女，工学博士，现任上海开放大学上海开放远程教育工程技术研究中心副研究员，入选上海市启明星项目（扬帆专项）。</p>
   <p>主要研究方向为自然语言处理与大语言模型，关注教育智能体如何通过多轮对话理解学习者需求、提供个性化辅导。</p>
-  <p>主持国家自然科学基金项目、上海市自然科学基金面上项目等科研课题5项。在国内外学术期刊和会议发表论文40余篇，代表性成果发表于 ACL、CVPR、<em>Neurocomputing</em> 等。参编教材2部，参与编制国家级指导性标准文件5项。现任中国中文信息学会青年工作委员会委员、上海市杨浦区青年联合会委员。</p>
+  <p>主持国家自然科学基金项目、上海市自然科学基金面上项目等科研课题7项。在国内外学术期刊和会议发表论文40余篇，代表性成果发表于 ACL、CVPR、<em>Neurocomputing</em> 等。参编教材2部，参与编制国家级指导性标准文件5项。现任中国中文信息学会青年工作委员会委员、上海市杨浦区青年联合会委员。</p>
   <details>
     <summary lang="en">English profile</summary>
     <p lang="en">Qingchun Bai is an associate researcher at the Shanghai Engineering Research Center of Open Distance Education, Shanghai Open University. She holds a PhD in engineering and was selected for Shanghai’s Rising Star (Yangfan) Program. Her research spans natural language processing and large language models. She studies how educational agents can use multi-turn dialogue to understand learners’ needs and provide personalized tutoring.</p>
-    <p lang="en">She has led five research projects, including projects funded by the National Natural Science Foundation of China and the General Program of the Shanghai Natural Science Foundation. She has published more than 40 papers, including work at ACL and CVPR and in <em>Neurocomputing</em>. She has contributed to two textbooks and five national standards guidance documents. She serves on the Youth Working Committee of the Chinese Information Processing Society of China and is a member of the Yangpu District Youth Federation in Shanghai.</p>
+    <p lang="en">She has led seven research projects, including projects funded by the National Natural Science Foundation of China and the General Program of the Shanghai Natural Science Foundation. She has published more than 40 papers, including work at ACL and CVPR and in <em>Neurocomputing</em>. She has contributed to two textbooks and five national standards guidance documents. She serves on the Youth Working Committee of the Chinese Information Processing Society of China and is a member of the Yangpu District Youth Federation in Shanghai.</p>
   </details>
 </section>
 
