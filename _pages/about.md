@@ -50,7 +50,7 @@ redirect_from:
     <li>
       <div class="paper-source"><span>2025</span> CVPR</div>
       <div><a class="paper-title" href="https://doi.org/10.1109/CVPR52734.2025.01826" lang="en">CL-MoE: Enhancing Multimodal Large Language Model with Dual Momentum Mixture-of-Experts for Continual Visual Question Answering</a>
-        <p class="paper-authors" lang="en">Tianyu Huai, Jie Zhou, Xingjiao Wu, Qin Chen, <strong>Qingchun Bai</strong>, Ze Zhou, and Liang He</p></div>
+        <p class="paper-authors" lang="en">Tianyu Huai, Jie Zhou, Xingjiao Wu, Qin Chen, <strong>Qingchun Bai</strong>, Ze Zhou, and Liang He · <a href="{{ '/files/cl-moe-2025.pdf' | relative_url }}">PDF Full Text</a></p></div>
     </li>
   </ul>
 </section>
