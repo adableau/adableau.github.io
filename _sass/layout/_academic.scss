@@ -27,32 +27,53 @@ html { font-size: 100%; }
   line-height: 1.55;
 }
 
-.publication-list, .teaching-entry { line-height: 1.6; }
+.teaching-entry { line-height: 1.6; }
+
+.publication-list {
+  max-width: 60rem;
+  font-size: .9375rem;
+  line-height: 1.5;
+}
+
+.publication-list > p {
+  margin: 0 0 .6rem;
+}
 .publication-list, .teaching-entry, .talk-entry { overflow-wrap: break-word; }
 
 .publication-list h2 {
-  margin: 2rem 0 .8rem;
-  border-top: 2px solid var(--academic-rule);
-  padding-top: 1rem;
-  font-size: 1.25rem;
+  margin: 1.35rem 0 .55rem;
+  border-top: 1px solid var(--academic-rule);
+  padding-top: .7rem;
+  font-size: 1.15rem;
   line-height: 1.35;
 }
 
 .publication-list h3 {
-  margin: 1.5rem 0 .5rem;
+  margin: 1rem 0 .35rem;
   color: var(--academic-accent);
   font-size: 1.02rem;
-  line-height: 1.45;
+  line-height: 1.35;
 }
 
 .publication-list [id] { scroll-margin-top: 5rem; }
 
 .publication-list ol, .publication-list ul {
-  margin: .45rem 0 1rem;
-  padding-inline-start: 1.55rem;
+  margin: .25rem 0 .7rem;
+  padding-inline-start: 1.65rem;
 }
 
-.publication-list li { margin: .45rem 0; }
+.publication-list li { margin: .3rem 0; }
+
+.publication-list > ol > li {
+  padding-inline-start: .2rem;
+}
+
+.publication-list > ol > li a[href$=".pdf"] {
+  display: inline-block;
+  margin-inline-start: .15em;
+  font-size: .9em;
+  white-space: nowrap;
+}
 .publication-list li::marker { color: var(--academic-muted); }
 .publication-list > hr { display: none; }
 
@@ -65,22 +86,46 @@ html { font-size: 100%; }
 .publication-nav {
   display: flex;
   flex-wrap: wrap;
-  gap: .35rem 1.15rem;
-  padding: .35rem 0;
-  font-size: .94rem;
+  gap: .15rem .95rem;
+  padding: .1rem 0;
+  font-size: .875rem;
   font-weight: 600;
 }
 
 .publication-nav a { padding: .25rem 0; }
 
+.publication-topics {
+  display: grid;
+  gap: .35rem .65rem;
+  align-items: start;
+}
+
+.publication-topics > h2,
+.publication-topics > p {
+  grid-column: 1 / -1;
+  margin-bottom: 0;
+}
+
+.publication-topics > p {
+  margin-top: 0;
+  margin-bottom: .25rem;
+  color: var(--academic-muted);
+  font-size: .875rem;
+}
+
 .publication-topics details {
-  margin: .55rem 0;
+  min-width: 0;
   border: 1px solid var(--academic-rule);
   border-radius: .3rem;
 }
 
+@media (min-width: 41em) {
+  .publication-topics { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+  .publication-topics details[open] { grid-column: 1 / -1; }
+}
+
 .publication-topics summary {
-  padding: .55rem .7rem;
+  padding: .5rem .65rem;
   cursor: pointer;
   color: var(--academic-accent);
   font-weight: 600;
